@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Maks 👋
 
-<!--
-**maksymilian-lubieniecki/maksymilian-lubieniecki** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+First-year **Computer Science** student at **Queen's University Belfast** (BSc with a placement year abroad), and a freelance junior developer and bookkeeper for Megalon Group.
 
-Here are some ideas to get you started:
+- 🔨 Currently learning: **Java** and object-oriented design, computer architecture and cyber security
+- 🌱 Open to: **summer internships** now, and a **placement year** in software development later in my degree
+- 🗣️ I speak English and Polish
+- 📫 [LinkedIn](https://www.linkedin.com/in/maksymilian-lubieniecki) · maks.lubie@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+| Project | What it is | Built with |
+|---|---|---|
+| [barbershop-booking-java](https://github.com/maksymilian-lubieniecki/barbershop-booking-java) | Object-oriented rebuild of my booking system: role-based access, booking rules that stop double-booking, reports, and 40 JUnit tests run by GitHub Actions | Java · SQLite · JUnit 5 |
+| [barbershop-booking-system](https://github.com/maksymilian-lubieniecki/barbershop-booking-system) | My A-Level coursework: a desktop app for bookings and staff records with bcrypt logins, email verification and Matplotlib reports | Python · CustomTkinter · SQLite |
+
+## Tools I use
+
+Java · Python · SQL · HTML · Git · VS Code · Eclipse · Odoo
