@@ -16,4 +16,4 @@ First-year **Computer Science** student at **Queen's University Belfast** (BSc w
 
 ## Tools I use
 
-Java · Python · SQL · HTML · Git · VS Code · Eclipse · Odoo
+Java · Python · SQL · HTML · Git · JSON · VS Code · Eclipse · Odoo
