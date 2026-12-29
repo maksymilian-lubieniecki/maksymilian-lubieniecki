@@ -11,7 +11,7 @@ First-year **Computer Science** student at **Queen's University Belfast** (BSc w
 
 | Project | What it is | Built with |
 | --- | --- | --- |
-| [barbershop-booking-java](https://github.com/maksymilian-lubieniecki/barbershop-booking-java) | Object-oriented rebuild of my booking system: role-based access, booking rules that stop double-booking, reports, and 40 JUnit tests run by GitHub Actions | Java · SQLite · JUnit 5 |
+| [barbershop-booking-java](https://github.com/maksymilian-lubieniecki/barbershop-booking-java) | Object-oriented rebuild of my booking system: role-based access, booking rules that stop double-booking, reports, and 54 JUnit tests run by GitHub Actions | Java · SQLite · JUnit 5 |
 | [barbershop-booking-system](https://github.com/maksymilian-lubieniecki/barbershop-booking-system) | My A-Level coursework: a desktop app for bookings and staff records with bcrypt logins, email verification and Matplotlib reports | Python · CustomTkinter · SQLite |
 
 ## Tools I use
